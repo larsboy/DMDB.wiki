@@ -1,4 +1,3 @@
-# Wad entry
 An entry in the _Wad_ table of DMDB represents one or more files which together contain the data for a map or a set of maps. A single .wad or .pk3 file is always the main file, providing the identity of the _Wad_ entry, but additional files to load with it should also be registered in the same entry, such as dehacked patch (.deh), separate music wad or bonus content. The wad file can be an _iwad_, containing the complete contents of a Doom-engine game, or it is a _pwad_, which depends on an iwad for the base content and is loaded on top of it to provide new content. The _Wad_ entry has one or more _Map_ entries.
 
 ### Core fields
