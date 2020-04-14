@@ -1,12 +1,12 @@
 # User guide
 
-Sub-pages:
+Sub-pages (TODO):
 - Database (folder)
 - Thing definitions
 - Read wad
 - Read folder
 - [Wads](https://github.com/larsboy/DMDB/wiki/Wads)
-- Map entry
+- Maps
 - Tags
 - People
 - Wad/map lists, filters, search
