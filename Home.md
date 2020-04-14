@@ -5,7 +5,7 @@ Sub-pages:
 - Thing definitions
 - Read wad
 - Read folder
-- [Wad entry](https://github.com/larsboy/DMDB/wiki/Wad-entry)
+- [Wads](https://github.com/larsboy/DMDB/wiki/Wads)
 - Map entry
 - Tags
 - People
