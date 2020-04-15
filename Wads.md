@@ -11,11 +11,11 @@ An entry in the _Wad_ table of DMDB represents one or more files which together 
 * Wad title: Name of the wad. For a single-map wad, this is also used as map title.
 * Iwad: The game this wad is for. For pwads, this specifies the iwad needed to play the wad. If entering an iwad into the database, select its type here. The application has a built-in list of known Doom-engine games recognized as iwads. There is also a _Custom_ option, for any iwads not in the list.
 * Is iwad: Checked if this wad is itself an iwad.
-* Engine: The main category of engine ("source port") needed to run the wad. Note that this categorisation does not capture details like different complevels or different versions of a source port. Such details should be entered in the _Port notes_ field. Not all existing source ports are currently covered by the supported engine categories (more will be added if the need arises). _Original_ means the wad should run with the original DOS executable for the given iwad (a.k.a. "vanilla"). _Limit-removing_ does not use specific port features, but will crash the original executable due to exceeding map geometry limits or containing non-standard lumps. _Custom_ indicates the wad has its own one-off executable built for it.
-* Play style
-* Year released
-* idgames ID
-* Ext.Rating
+* Engine: The main category of engine ("source port") needed to run the wad. Note that this categorisation does not capture details like different complevels or different versions of a source port. Such details should be entered in the _Port notes_ field. _Original_ means the wad should run with the original DOS executable for the given iwad (a.k.a. "vanilla"). _Limit-removing_ does not use specific port features, but will crash the original executable due to exceeding map geometry limits or containing non-standard lumps. _Custom_ indicates the wad has its own one-off executable built for it. Others are source ports which introduce new features. Not all existing source ports are currently covered by the supported engine categories (more will be added if the need arises).
+* Play style: Used to distinguish between the original _2.5D_ (no jumping, no freelook) and _3D_ (wads meant to be played with a modern control scheme, and/or room-over-room). There is also _special_, to capture non-FPS games like side-scrollers.
+* Year released: This will be automatically set from file timestamp, but you may in some cases want to change it manually. If a wad has been released in several revisions, in different years, it is a question of how you want to reflect this in the database. It is of course possible to include multiple versions of a wad, or just the most recent version (in which case you can still choose to use the original release year). Also note that year is only a wad field, it is not on individual map entries.
+* idgames ID (not currently used): Numerical ID in the idgames database, for wads which can be found there.
+* Ext.Rating (not currently used): Field reserved for an external (non-personal) rating of the wad, such as a community average.
 
 ### Content flags
 Also part of the core fields are a set of content flags, to indicate additional content (other than map data) included in this resource.
