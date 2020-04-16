@@ -18,25 +18,25 @@ An entry in the _Wad_ table of DMDB represents one or more files which together 
 * Ext.Rating (not currently used): Field reserved for an external (non-personal) rating of the wad, such as a community average.
 
 ### Content flags
-Also part of the core fields are a set of content flags, to indicate additional content (other than map data) included in this resource.
-* Sprites
-* Textures
-* Other graphics
-* Palette
-* Sounds
-* Music
-* Dehacked/BEX
-* Monsters/items
-* Scripts
-* GL nodes
+Also part of the core fields are a set of content flags, to indicate additional content (other than map data) included in this resource. Use the _Resources_ text field if you want to give details.
+* Sprites: Changed/new sprites (map things, weapons, etc.).
+* Textures: Patches, flats and other textures for walls, floors and ceilings.
+* Other graphics: Other than sprites and textures, such as titlepic.
+* Palette: Palette data, such as PLAYPAL and colormaps.
+* Sounds: Sound effects.
+* Music: Music tracks.
+* Dehacked/BEX: A Dehacked patch, or the Boom equivalent.
+* Monsters/items: New or modified monsters or items. This could be in Dehacked form or port-specific definitions like Decorate.
+* Scripts: Script lumps/files, such as ACS or ZScript.
+* GL nodes: Map nodes in a GL format, indicating the wad is for a hardware renderer.
 
 ### Personal fields
-* Rating
-* Total playtime
-* File present
+* Rating: Your personal rating of the wad. For a single-map wad, this uses the map rating, while a multi-map wad has an independent wad rating. Rating is currently scaled to a 0-10 range.
+* Total playtime: The sum of the playtime of each map in the wad.
+* File present: To indicate if you have the wad in the local file system.
 
 ### Text fields
-* Resources
-* Port notes
-* Web links
-* Description/review
+* Resources: To give a brief textual description of additional wad resources like graphics, sound and music, complementing the content flags.
+* Port notes: To complement the _Engine_ category with compatibility information, such as errors occuring on certain ports/versions.
+* Web links (not currently used): URLs, such as to an online review or description of the wad. The intention is to show these as clickable links.
+* Description/review: Free text, to write what you want about the wad.
