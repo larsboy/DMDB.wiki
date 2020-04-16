@@ -2,7 +2,7 @@
 
 Sub-pages (TODO):
 - Database (folder)
-- Thing definitions
+- [Thing definitions](https://github.com/larsboy/DMDB/wiki/Thing-definitions)
 - Read wad
 - Read folder
 - [Wads](https://github.com/larsboy/DMDB/wiki/Wads)
