@@ -31,6 +31,7 @@ Also part of the core fields are a set of content flags, to indicate additional 
 * GL nodes: Map nodes in a GL format, indicating the wad is for a hardware renderer.
 
 ### Personal fields
+A personal complement to the core data, stored separately.
 * Rating: Your personal rating of the wad. For a single-map wad, this uses the map rating, while a multi-map wad has an independent wad rating. Rating is currently scaled to a 0-10 range.
 * Total playtime: The sum of the playtime of each map in the wad.
 * File present: To indicate if you have the wad in the local file system.
