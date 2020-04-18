@@ -3,12 +3,13 @@ The _Map_ can be seen as the primary object in this database. A Map entry must a
 ![Screenshot](https://raw.githubusercontent.com/wiki/larsboy/DMDB/img/map.png)
 
 ### Main fields
-* **Map title**:
-* **Map**:
-* **Non-level**:
-* **Authors**:
-* **Based on**:
-* **Style tags**:
+* **DBID**: Internal database key. Starts at 1 is is incremented for each new addition, so will indicate the chronological order of addition to the database.
+* **Map title**: The name shown to the player, such as "Hangar". Wad analysis parses Dehacked and MAPINFO lumps if found, and can extract the title from these sources, otherwise it must be entered manually. This field can be left empty, and some user-made maps don't have titles. For single-map wads, the map uses the wad title.
+* **Map**: The internal "lump" name, which typically indicates its position in the game, such as "E1M1" and "MAP01". This is used as the unique identifier of a map entry within a wad. If there are duplicates within the files of a wad entry, a letter is added to make them unique, such as "MAP01a", "MAP01b", etc.
+* **Non-level**: A flag to mark the map as not having gameplay. This could be a placeholder or "outro" map (some wads end with an empty map to prevent the player from entering a stock map), or a map used for a cutscene in a port like ZDoom. It is an open question exactly where to draw the line, and also whether to include such maps in the database or not, but this flag is included so they can be filtered out.
+* **Authors**: The map can have two Author references, specifying who made the map. These are _People_ entries, which have their own table in the database. Select from the list of available entries, or make a new one. A People entry can also be a group, making it possible to represent a map having any number of authors. See the People page for details.
+* **Based on/Same as**: This is a reference to another map in the database, to represent a relation. When creating or editing this reference, there is a checkbox to make it a _Same as_ relation. If map B is _Same as_ map A, they are exact copies, with the possible exception of very minor details, such as bug fixes. For instance, some maps have been included in multiple wads. Otherwise the relation is _Based on_. If map B is _Based on_ map A, B is a modified version of A or is using major parts of A. For instance, Doom's secret level E3M9 is _Based on_ E3M1. This relation is not meant for maps which take a clear inspiration from or is an homage to another map, if they are made from scratch, but rather for when parts of the map geometry is reused directly.
+* **Style tags**: A set of custom labels can be added to a map, meant to say something about its texture, layout or gameplay style. The table of tags is part of the database, and the idea is to reuse common tags to make it easy to find maps of certain types. See the Style tags page for details.
 
 ### Game modes
 * TODO
