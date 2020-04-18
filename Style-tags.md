@@ -12,6 +12,6 @@ The database has a table for _Style tags_ - custom labels which can be applied t
 ### Tips
 * Think through how you want to use tags before starting to do so, and try to be consistent in their application.
 * Don't make too many/fine-grained tags, and make sure to reuse the ones you have. The point of tags is to be able to find maps which are similar in some way, so if a tag is only used once it has no value.
-* Only tag for significant themes in a map, not to capture every single theme you can find in it. Many Doom maps are highly abstract and change texture theme from room to room. These typically have no significant style to tag, or make a tag to capture this randomness.
+* Only tag for significant themes in a map, not to capture every single theme you can find in it. Many Doom maps are highly abstract and change texture theme from room to room. These typically have no significant style to tag, or you can make a tag to capture this randomness.
 * Don't make tags for something already covered by other map or wad fields, such as "2019" or "Coop".
-* You can make custom lists to capture groups of wad or maps. Use these instead of tags for anything which isn't a style/theme, such as "Master levels" or "Cacoward winners".
+* You can make custom lists to capture groups of wads or maps. Use these instead of tags for anything which isn't a style/theme, such as "Master levels" or "Cacoward winners".
