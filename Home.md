@@ -8,7 +8,7 @@ Sub-pages (TODO):
 - [Wads](https://github.com/larsboy/DMDB/wiki/Wads)
 - Maps
 - [Style tags](https://github.com/larsboy/DMDB/wiki/Style-tags)
-- People
+- [People](https://github.com/larsboy/DMDB/wiki/People)
 - Wad/map lists, filters, search
 - Edit and delete
 - Statistics
