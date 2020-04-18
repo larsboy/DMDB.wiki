@@ -17,6 +17,7 @@ A map can be more or less suited to single-player, cooperative and deathmatch pl
 * **Starts only**: Starts are present, but the map is not made for this game mode.
 * **Should work**: Compatible, but not explicitly designed for (typically used for coop in single-player maps without coop-specific additions).
 * **Made for**: Explicitly designed to play well in this mode.
+
 The map analysis will fill in these fields with a best-guess effort based on the content, especially the mode flags on map things.
 
 The map entry also has an _Other mode_ field, for maps made for other modes like CTF and Invasion, although not many options are available here yet.
