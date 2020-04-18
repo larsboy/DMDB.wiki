@@ -3,7 +3,7 @@ The database has a table for _Style tags_ - custom labels which can be applied t
 ![Screenshot](https://raw.githubusercontent.com/wiki/larsboy/DMDB/img/tags.png)
 
 ### Working with tags
-* In edit mode, you can add and remove tags from a map entry.
+* In edit mode, you can add and remove tags from a map entry. Select the tag and press the minus-button to remove.
 * The tag table is also available from the menu/toolbar.
 * **Edit**: You can rename the tag, which affect each use of the tag.
 * **Merge**: Two tags can be merged. The first tag is deleted, and all references to it are replaced by the tag you merge with. Useful if you discover you have used two different tags for the same thing.
