@@ -7,12 +7,19 @@ The _Map_ can be seen as the primary object in this database. A Map entry must a
 * **Map title**: The name shown to the player, such as "Hangar". Wad analysis parses Dehacked and MAPINFO lumps if found, and can extract the title from these sources, otherwise it must be entered manually. This field can be left empty, and some user-made maps don't have titles. For single-map wads, the map uses the wad title.
 * **Map**: The internal "lump" name, which typically indicates its position in the game, such as "E1M1" and "MAP01". This is used as the unique identifier of a map entry within a wad. If there are duplicates within the files of a wad entry, a letter is added to make them unique, such as "MAP01a", "MAP01b", etc.
 * **Non-level**: A flag to mark the map as not having gameplay. This could be a placeholder or "outro" map (some wads end with an empty map to prevent the player from entering a stock map), or a map used for a cutscene in a port like ZDoom. It is an open question exactly where to draw the line, and also whether to include such maps in the database or not, but this flag is included so they can be filtered out.
-* **Authors**: The map can have two Author references, specifying who made the map. These are _People_ entries, which have their own table in the database. Select from the list of available entries, or make a new one. A People entry can also be a group, making it possible to represent a map having any number of authors. See the People page for details.
+* **Authors**: The map can have two Author references, specifying who made the map. These are _People_ entries, which have their own table in the database. Select from the list of available entries, or make a new one. A People entry can also be a group, making it possible to represent a map having any number of authors. See the [People page](https://github.com/larsboy/DMDB/wiki/People) for details.
 * **Based on/Same as**: This is a reference to another map in the database, to represent a relation. When creating or editing this reference, there is a checkbox to make it a _Same as_ relation. If map B is _Same as_ map A, they are exact copies, with the possible exception of very minor details, such as bug fixes. For instance, some maps have been included in multiple wads. Otherwise the relation is _Based on_. If map B is _Based on_ map A, B is a modified version of A or is using major parts of A. For instance, Doom's secret level E3M9 is _Based on_ E3M1. This relation is not meant for maps which take a clear inspiration from or is an homage to another map, if they are made from scratch, but rather for when parts of the map geometry is reused directly.
-* **Style tags**: A set of custom labels can be added to a map, meant to say something about its texture, layout or gameplay style. The table of tags is part of the database, and the idea is to reuse common tags to make it easy to find maps of certain types. See the Style tags page for details.
+* **Style tags**: A set of custom labels can be added to a map, meant to say something about its texture, layout or gameplay style. The table of tags is part of the database, and the idea is to reuse common tags to make it easy to find maps of certain types. See the [Style tags page](https://github.com/larsboy/DMDB/wiki/Style-tags) for details.
 
 ### Game modes
-* TODO
+A map can be more or less suited to single-player, cooperative and deathmatch play. For each of these three modes, the possible values are:
+* **No**: Starting locations for the mode is missing from the map, so it is simply not possible, unless you modify the map or use a port which adds them.
+* **Starts only**: Starts are present, but the map is not made for this game mode.
+* **Should work**: Compatible, but not explicitly designed for (typically used for coop in single-player maps without coop-specific additions).
+* **Made for**: Explicitly designed to play well in this mode.
+The map analysis will fill in these fields with a best-guess effort based on the content, especially the mode flags on map things.
+
+The map entry also has an _Other mode_ field, for maps made for other modes like CTF and Invasion, although not many options are available here yet.
 
 ### Stats
 * TODO
