@@ -7,7 +7,7 @@ Sub-pages (TODO):
 - Read folder
 - [Wads](https://github.com/larsboy/DMDB/wiki/Wads)
 - Maps
-- Tags
+- [Style tags](https://github.com/larsboy/DMDB/wiki/Style-tags)
 - People
 - Wad/map lists, filters, search
 - Edit and delete
