@@ -1,7 +1,7 @@
 # User guide
 
-Sub-pages (TODO):
-- Installation and setup
+Topics:
+- [Installation and setup](https://github.com/larsboy/DMDB/wiki/Installation-and-setup)
 - [Thing definitions](https://github.com/larsboy/DMDB/wiki/Thing-definitions)
 - Read wad
 - Read folder
@@ -9,6 +9,5 @@ Sub-pages (TODO):
 - [Maps](https://github.com/larsboy/DMDB/wiki/Maps)
 - [Style tags](https://github.com/larsboy/DMDB/wiki/Style-tags)
 - [People](https://github.com/larsboy/DMDB/wiki/People)
-- Wad/map lists, filters, search
-- Edit and delete
+- Viewing the database
 - Statistics
