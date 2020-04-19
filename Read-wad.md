@@ -20,7 +20,7 @@ The following buttons can be found in the bottom of the window:
 * **Remove file..** (zip): If reading a zip with multiple files, files can be removed from the report.
 * **Map things..**: Opens the table of _Thing definitions_ which will be used to analyse the maps. This is based on the Wad classification (iwad and engine), and modified with content from any Dehacked or Decorate in the wad. Modified lines are highlighted. Double-click a line to edit it. See the [Thing definitions page](https://github.com/larsboy/DMDB/wiki/Thing-definitions) for more.
 * **Aspects..**: Toggle which aspects of Wad and Map entries to populate when creating or updating database entries. All aspects are enabled by default. You may want to turn off some aspects if you are updating existing entries where you have made changes you don't want to overwrite. Note that your choices are persistent, and will be the new defaults the next time you process a wad.
-* **Add to database**: Creates or updates a wad database entry based on the report contents (more **below**).
+* **Add to database**: Creates or updates a wad database entry based on the report contents ([more below](https://github.com/larsboy/DMDB/wiki/Read-wad#add-to-database)).
 * **Discard**: Close the window without adding the wad to the database.
 
 ### Map report
