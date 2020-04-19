@@ -3,7 +3,7 @@
 Topics:
 - [Installation and setup](https://github.com/larsboy/DMDB/wiki/Installation-and-setup)
 - [Thing definitions](https://github.com/larsboy/DMDB/wiki/Thing-definitions)
-- Read wad
+- [Read wad](https://github.com/larsboy/DMDB/wiki/Read-wad)
 - Read folder
 - [Wads](https://github.com/larsboy/DMDB/wiki/Wads)
 - [Maps](https://github.com/larsboy/DMDB/wiki/Maps)
