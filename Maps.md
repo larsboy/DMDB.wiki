@@ -23,10 +23,23 @@ The map analysis will fill in these fields with a best-guess effort based on the
 The map entry also has an _Other mode_ field, for maps made for other modes like CTF and Invasion, although not many options are available here yet.
 
 ### Stats
-* TODO
+* **Linedefs**, **Sectors**, **Things**: Counts number of key objects in map data.
+* **Secrets**: Number of secrets. Map analysis counts sectors tagged as secret in the various map formats (and lines, in UDMF).
+* **Area (MU)**: Total area of all sectors, in "Mega Units". 1024x1024 map units is 1 MU. Note that this is computed by map analysis by using the BSP tree (nodes) of the map data. It therefore requires nodes to be included and in a supported format (should be all, except compressed nodes), otherwise it will be 0. Nodes from early node-builders can have inaccuracies, which will be reflected in the calculated area, but node area outside the boundaries of map geometry will in any case be discarded.
+* **Linedef/Area**:
+* **Difficulty settings**:
+* **Voodoo doll**:
+* **Unknown things**:
 
 ### Gameplay stats
-* TODO
+* **Enemy count**:
+* **Enemy spawning**, **Excessive spawning**:
+* **Total hit points**:
+* **Ammo ratio**:
+* **Health ratio**:
+* **Armor ratio**:
+* **Enemy/Area**:
+* **HitPoint/Area**:
 
 ### Personal
 * TODO
