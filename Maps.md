@@ -10,6 +10,7 @@ The _Map_ entry represents a single level. A Map entry must always belong to a _
 * **Authors**: The map can have two Author references, specifying who made the map. These are _People_ entries, which have their own table in the database. Select from the list of available entries, or make a new one. A People entry can also be a group, making it possible to represent a map having any number of authors. See the [People page](https://github.com/larsboy/DMDB/wiki/People) for details.
 * **Based on/Same as**: This is a reference to another map in the database, to represent a relation. When creating or editing this reference, there is a checkbox to make it a _Same as_ relation. If map B is _Same as_ map A, they are exact copies, with the possible exception of very minor details, such as bug fixes. For instance, some maps have been included in multiple wads. Otherwise the relation is _Based on_. If map B is _Based on_ map A, B is a modified version of A or is using major parts of A. For instance, Doom's secret level E3M9 is _Based on_ E3M1. This relation is not meant for maps which take an inspiration from or is an homage to another map, if they are made from scratch, but rather for when parts of the map geometry is reused directly.
 * **Style tags**: A set of custom labels can be added to a map, meant to say something about its texture, layout or gameplay style. The table of tags is part of the database, and the idea is to reuse common tags to make it easy to find maps of certain types. See the [Style tags page](https://github.com/larsboy/DMDB/wiki/Style-tags) for details.
+* **Ext.Rating** (not currently used): Field reserved for an external (non-personal) rating of the map, such as a community average.
 
 ### Game modes
 A map can be more or less suited to single-player, cooperative and deathmatch play. For each of these three modes, the possible values are:
@@ -34,7 +35,7 @@ The map entry also has an _Other mode_ field, for maps made for other modes like
 * **Unknown things**: If the map analysis found thing IDs (DoomEd numbers) not in the [Thing definitions](https://github.com/larsboy/DMDB/wiki/Thing-definitions).
 
 ### Gameplay stats
-These are computed in the map analysis based on [Thing definitions](https://github.com/larsboy/DMDB/wiki/Thing-definitions).
+These are computed in the map analysis based on [Thing definitions](https://github.com/larsboy/DMDB/wiki/Thing-definitions). Note that while the map analysis report contains numbers for each of the three skill levels distinguished between in map data, only the highest of these are stored in the database entry (this matches _Ultra-Violence_ in Doom).
 * **Enemy count**: Total number of map things categorised as _Monster_.
 * **Enemy spawning**, **Excessive spawning**: Flags to indicate that additional monsters can be introduced during play. The first indicates the map is set up for some spawning (or reanimation). This is set by map analysis if monsters like the Archvile or Pain Elemental are found. The _Excessive_ flag indicates that there will be _significantly_ more enemies than the static enemy and hit point counts indicate. This should typically be checked for Icon of Sin-style monster spawning or if scripting is used to introduce significant amounts of enemies. The point of the flag is to say that the static counts, and therefore the ratios, are not really representative of the total experience.
 * **Total hit points**: Sum of hit points of the monsters. Note that the analysis by default is based on 1 hp as the average damage done by one standard Doom bullet, 1/10th of the health value used internally. Also note that non-monster things such as destructible decorations can contribute to this number (you may want to revise the Thing definition table for wads with custom things during the analysis).
@@ -45,7 +46,11 @@ These are computed in the map analysis based on [Thing definitions](https://gith
 * **HitPoint/Area**: Likewise, the ratio of enemy hit points pr MU.
 
 ### Personal
-* TODO
+A personal complement to the core data, stored separately.
+* **Played/won**: TODO
+* **Rating**: Your personal rating of the map. For a single-map wad, this rating also applies to the Wad entry, while a multi-map wad has an independent wad rating. Rating is currently scaled to a 0-10 range.
+* **Difficulty**: A broad categorisation of the difficulty as _Easy_, _Medium_, _Hard_ or _Ultra-Hard_.
+* **Play time**: Approximate time to play through the map, in minutes. The intention is for this to reflect a complete but efficient play-through, killing all monsters and collecting all secrets if feasible, if you know what you are doing. It is not meant as a par time or speedrun, but also excluding all wasted time. Note that it is stored as a single byte, so caps out at 4 and a quarter hours.
 
 ### Additional media
 * TODO
