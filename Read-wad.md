@@ -5,6 +5,15 @@ The Doom Map Database reads content files for Doom-engine games. It can produce 
 * Additional files can be added to the Wad analysis and included in the Wad database entry. In addition to .wad and .pk3 files, this currently includes **deh** files (for external Dehacked patch).
 * **Zip** archives. All wad, pk3 and deh files found in the zip will be added to the Wad analysis.
 
+#### Supported content
+* Any of the original Doom-engine games, and pwads for these games.
+* Dehacked modifications.
+* Additional wad lumps for Boom, Legacy, ZDoom and GZdoom families of ports.
+* Maps in original/Boom, Hexen/ZDoom and UDMF formats.
+* Nodes in the original and variety of extended and GL formats (but not compressed nodes).
+* Map things for Doom, Heretic, Boom, ZDoom/GZdoom and Skulltag.
+* Decorate for new/modified map things.
+
 Note that the database only allows entries for a file (or set of files) which contains maps.
 
 ### Wad classification
