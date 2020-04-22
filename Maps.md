@@ -47,10 +47,12 @@ These are computed in the map analysis based on [Thing definitions](https://gith
 
 ### Personal
 A personal complement to the core data, stored separately.
-* **Played/won**: TODO
+* **Played/won**: For you to record which maps you have played. So far you can also separate between having "won" the map on three different skill levels. What this means is up to you, but the intention is to represent beating the map without saving, from a pistol start if this is feasible.
 * **Rating**: Your personal rating of the map. For a single-map wad, this rating also applies to the Wad entry, while a multi-map wad has an independent wad rating. Rating is currently scaled to a 0-10 range.
 * **Difficulty**: A broad categorisation of the difficulty as _Easy_, _Medium_, _Hard_ or _Ultra-Hard_.
-* **Play time**: Approximate time to play through the map, in minutes. The intention is for this to reflect a complete but efficient play-through, killing all monsters and collecting all secrets if feasible, if you know what you are doing. It is not meant as a par time or speedrun, but also excluding all wasted time. Note that it is stored as a single byte, so caps out at 4 and a quarter hours.
+* **Play time**: Approximate time to play through the map, in minutes. The intention is for this to reflect a complete play-through, killing all monsters and collecting all secrets if feasible, efficient but not rushed. It is not meant as a par time or speedrun, but also excluding all wasted time. Note that it is stored as a single byte, so caps out at 4 and a quarter hours.
 
 ### Additional media
-* TODO
+* **Description/review**: Textual description - write want you want about the map.
+* **Map image**: A simple line drawing is made from the map data when the map is entered into the database.
+* **Screenshot**: You can enter a screenshot of the level. In the screenshot field of map dialogs, drag and drop a file, double-click for file dialog, or paste from clipboard. The image file is stored in the database folder. Note that the application has a setting for maximum resolution, and automatically scales down larger images, to restrict file size.
