@@ -9,5 +9,5 @@ Topics:
 - [Maps](https://github.com/larsboy/DMDB/wiki/Maps)
 - [Style tags](https://github.com/larsboy/DMDB/wiki/Style-tags)
 - [People](https://github.com/larsboy/DMDB/wiki/People)
-- Viewing the database
-- Statistics
+- [Viewing the database](https://github.com/larsboy/DMDB/wiki/Viewing-the-database)
+- [Statistics](https://github.com/larsboy/DMDB/wiki/Statistics)
