@@ -6,7 +6,7 @@ DMDB can generate quite extensive statistics from all the numerical data in the 
 ![Screenshot](https://raw.githubusercontent.com/wiki/larsboy/DMDB/img/statistics.png)
 
 ### Table by category
-Each of the _Statistics by_ options gives a table with the maps categorised according to some field in the first row, such as year, engine or author. Various counts and averages are given for each category. Double-click on a line to bring up a detailed report for that category.
+Each of the _Statistics by_ options gives a table with the maps categorised according to some field in the first row, such as year, engine or author. Various counts and averages are given for each category. The table can be sorted on any column (click the column header). Double-click on a line to bring up a detailed report for that category.
 
 ### Detailed report
 Extensive statistics for some collection of maps. _Total statistics_ from the menu reports on the current data view. Double-clicking on a line in a statistics category table shows the detailed report for that line.
