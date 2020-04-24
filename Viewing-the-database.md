@@ -30,7 +30,9 @@ Note that so far only the core fields are searched, not the larger descriptive t
 Various other sorted lists, such as people and tags, have text searches which work in the same way.
 
 ### Wad and map dialogs
-TODO
+Double-click an entry in the main entry list to bring up a dialog with all fields. A wad is either shown in a wad dialog, or a combined dialog which includes map fields. A map is either shown in a map dialog, or the combined dialog which includes the wad fields. You can select the dialog type in the application settings (and you can select either type from the right-click menu in the list).
+
+The _Previous/Next_ buttons in the wad and map dialogs goes through the currently sorted and filtered list. The wad dialog has a list of maps, and these can be opened in a map dialog. The map dialog has buttons to access the wad entry, authors and any _Based on/Same as_ map entry. The combined dialog allows seeing the fields of one map entry at a time, selectable from the map list, together with the wad fields. By default, only the personal fields are editable in these dialogs. In edit mode (see next section) all stored fields are editable.
 
 ### Edit content
-TODO
+Firstly, note that while you can always read files to create new entries or edit personal fields, the rest of the content can only be modified in _Edit mode_. The edit mode can be toggled on the toolbar. You can then edit all fields in the map and wad dialogs, and you can work with the [People](https://github.com/larsboy/DMDB/wiki/People) and [Tags](https://github.com/larsboy/DMDB/wiki/Style-tags) tables. You can delete wad and map entries from their right-click menu in the main list. Keep in mind that there is no undo feature, and most changes are persisted right away (if you close a dialog with the top right cross, without navigating to another entry first, any current changes are cancelled). So be careful in edit mode, and make a backup of the database once in a while.
