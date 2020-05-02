@@ -3,7 +3,7 @@ The Doom Map Database reads content files for Doom-engine games. It can produce 
 ### Supported files
 * The main file must be either a **wad** or a **pk3**.
 * Additional files can be added to the Wad analysis and included in the Wad database entry. In addition to .wad and .pk3 files, this currently includes **deh** files (for external Dehacked patch).
-* **Zip** archives. All wad, pk3 and deh files found in the zip will be added to the Wad analysis.
+* **Zip** archives, including nested zips. All wad, pk3 and deh files found in the zip will be added to the Wad analysis.
 
 #### Supported content
 * Any of the original Doom-engine games, and pwads for these games.
@@ -14,7 +14,10 @@ The Doom Map Database reads content files for Doom-engine games. It can produce 
 * Map things for Doom, Heretic, Boom, ZDoom/GZdoom and Skulltag.
 * Decorate for new/modified map things.
 
-Note that the database only allows entries for a file (or set of files) which contains maps.
+#### Limitations
+Firstly, note that the database only allows entries for a file (or set of files) which contains maps.
+
+The zip implementation in DMDB supports the most commonly used compression methods, but there are some old archives with unsupported methods. Unsupported files can be copied to the _failed_ folder of the database (mainly useful when processing a folder of many files, to easily find those which require manual attention). Such a zip needs to be uncompressed with an external tool like 7-Zip. The application is also unable to handle file names starting with hashtag - there exists a few such wads (rename to process with DMDB). When working with nested zips, it is possible to find two wads with the same name in the same package (in separate inner zips). Only the first file found will be used.
 
 ### Wad classification
 Reading the file, the application tries to deduce the _Iwad_ and _Engine_ type it is for. A dialog is shown, allowing you to adjust this classification. This helps the map analysis be correct. See _Iwad_ and _Engine_ under [Wad core fields](https://github.com/larsboy/DMDB/wiki/Wads#core-fields) for more.
@@ -28,7 +31,7 @@ The following buttons can be found in the bottom of the window:
 * **Add file..** (if not zip): If reading a wad or pk3 directly, additional files can be added to the report, such as an external Dehacked path or music wad. If you will create a wad entry in the database, make sure to include all content files which belongs to the wad, for a complete entry.
 * **Remove file..** (if zip): If reading a zip with multiple files, files can be removed from the report.
 * **Map things..**: Opens the table of _Thing definitions_ which will be used to analyse the maps. This is based on the Wad classification (iwad and engine), and modified with content from any Dehacked or Decorate in the wad. Modified lines are highlighted. Double-click a line to edit it. See the [Thing definitions page](https://github.com/larsboy/DMDB/wiki/Thing-definitions) for more.
-* **Aspects..**: Toggle which aspects of Wad and Map entries to populate when creating or updating database entries. All aspects are enabled by default. You may want to turn off some aspects if you are updating existing entries where you have made changes you don't want to overwrite. Note that your choices are persistent, and will be the new defaults the next time you process a wad.
+* **Aspects..**: Toggle which aspects of Wad and Map entries to populate when creating or updating database entries. All aspects are enabled by default. You may want to turn off some aspects if you are updating existing entries where you have made changes you don't want to overwrite. There is also an option to copy archives the application is unable to process into the _failed_ folder of the database. Note that your choices are persistent, and will be the new defaults the next time you process a wad.
 * **Add to database**: Creates or updates a wad database entry based on the report contents ([more below](https://github.com/larsboy/DMDB/wiki/Read-wad#add-to-database)).
 * **Discard**: Close the window without adding the wad to the database.
 
