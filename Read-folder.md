@@ -14,8 +14,8 @@ Before starting to process the files, there are three pages of options you can s
 * Map template: [See description for single wad](https://github.com/larsboy/DMDB/wiki/Read-wad#map-template). Again, this applies to all wads processed, so you usually want to leave these blank.
 
 ### Processing
-The progress dialog has a log listing each file processed. If there are errors, this will be indicated here. Once done, all successful entries will be in the database.
+The progress dialog has a log listing each file processed. If there are errors, this will be indicated here. Once done, all successful entries will be in the database. There is a glitch with this dialog, where it can become unresponsive while files are processed, in which case it won't refresh until processing is finished.
 
-Note that processing large files can take some time, especially maps in UDMF format, as these amount to a lot of text parsing. It is therefore advised to process such files one by one.
+Note that processing many large files can take some time, especially maps in UDMF format, as these amount to a lot of text parsing. It is therefore advised to process such files one by one.
 
 ![Screenshot](https://raw.githubusercontent.com/wiki/larsboy/DMDB/img/progress.png)
